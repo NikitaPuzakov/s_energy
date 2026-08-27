@@ -1,0 +1,203 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+}
+
+
+.header_text {
+  color: #013369;
+    text-decoration: none;
+    font-family: Calibri;
+    font-weight: bold;
+    font-size: 25px;
+}
+.ordinary_text {
+    text-decoration: none;
+    font-family: Calibri;
+    font-weight: normal;
+    font-size: 15px;
+}
+.red_ordinary_text {
+  color: red;
+    text-decoration: none;
+    font-family: Calibri;
+    font-weight: normal;
+    font-size: 15px;
+}
+
+.part_of_form {
+  display: flex;
+  width: 50%; /* Обязательна фиксированная ширина */
+  margin: 0 auto;
+  flex-direction: column;
+  align-items: center;
+}
+
+.block_of_field {
+    display: block;
+    width: 500px;
+    justify-content: center;
+    margin: 5px 0;
+    align-items: center;
+    
+    }
+.block_of_checkbox {
+  display: block;
+    width: 500px;
+    justify-content: center;
+}
+
+.block_of_checkbox_1 {
+  display: flex;
+  align-items: center;
+
+}
+.href_on_white {
+  color: #034082;
+  text-decoration: none;
+  font-family: Calibri;
+  font-size: 15px;
+  transition: all 0.3s ease-in-out; /* плавные переходы для всех свойств */
+  position: relative;
+  overflow: hidden; /* скрывает эффекты за пределами элемента */
+}
+/* Ссылка (При наведении курсора)*/
+.href_on_white:hover {
+  color: #99c4f3;
+}
+/* Ссылка (При нажатии)*/
+.href_on_white:active {
+  color: #3A8AFB; /* более насыщенный синий при нажатии */
+  transform: translateY(0); /* возвращает в исходное положение */
+}
+
+
+
+
+
+
+.block_of_checkbox_1 input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+
+}
+.button_block {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.btn_reg {
+  display: flex;
+  background-color: #013369;
+  border: 1px solid #054992;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 190px;
+  height: 45px;
+  font-family: Calibri;
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none; /* убирает подчёркивание, если кнопка — ссылка */
+  cursor: pointer; /* меняет курсор на указатель при наведении */
+  transition: all 0.3s ease-in-out; /* плавные переходы для всех изменяемых свойств */
+  position: relative;
+  overflow: hidden; /* скрывает эффекты за пределами кнопки */
+}
+
+.btn_reg:hover {
+  background-color: #4A9BFC; /* чуть более тёмный синий при наведении */
+  border-color: #4A9BFC;
+  transform: translateY(-2px); /* слегка поднимает кнопку */
+  box-shadow: 0 4px 8px rgba(95, 171, 253, 0.3); /* добавляет тень */
+}
+
+.btn_reg:active {
+  background-color: #3A8AFB; /* ещё более тёмный синий при нажатии */
+  border-color: #3A8AFB;
+  transform: translateY(0); /* возвращает в исходное положение */
+  box-shadow: 0 2px 4px rgba(58, 138, 251, 0.4); /* уменьшает тень */
+}
+
+/* Дополнительно: эффект нажатия (вдавленная кнопка) */
+.btn_reg:active::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+.field_name {
+    color: #262626;
+    text-decoration: none;
+    font-family: Calibri;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 0;
+}
+.error-message {
+    color: #ff0000;
+    background-color: #ffe6e6;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-family: Calibri;
+    padding-left: 20px; /* Отступ для маркеров списка */
+}
+
+input, textarea, select {
+  width: 500px;
+  padding: 6px;
+  margin: 2px 0;
+  border: 1px solid #d8d8d8;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-family: Calibri;
+  font-size: 14px;
+  color: #9c9a9a; /* Тёмно‑серый цвет */
+}
+
+
+option {
+  width: 500px;
+  padding: 6px;
+  margin: 2px 0;
+  border: 1px solid #d8d8d8;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-family: Calibri;
+  font-size: 14px;
+  color: #9c9a9a; /* Тёмно‑серый цвет */
+}
+
+/* Для современных браузеров */
+::placeholder {
+  color: #9c9a9a;
+}
+
+/* WebKit (Chrome, Safari, Opera) */
+::-webkit-input-placeholder {
+  color: #9c9a9a;
+}
+
+/* Firefox */
+::-moz-placeholder {
+  color: #9c9a9a;
+  opacity: 1; /* Firefox по умолчанию делает placeholder полупрозрачным */
+}
+
+/* IE 10–11 и Edge */
+:-ms-input-placeholder {
+  color: #9c9a9a;
+}

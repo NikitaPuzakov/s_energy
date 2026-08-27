@@ -1,0 +1,82 @@
+.parent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* горизонтальное центрирование */
+  align-items: center;    /* вертикальное центрирование */
+  width: 100%;
+}
+.main {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    }
+.btn {
+  display: flex;
+  background-color: #5FABFD;
+  border: 1px solid #5FABFD;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 100px;
+  height: 30px;
+  font-family: Calibri;
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none; /* убирает подчёркивание, если кнопка — ссылка */
+  cursor: pointer; /* меняет курсор на указатель при наведении */
+  transition: all 0.3s ease-in-out; /* плавные переходы для всех изменяемых свойств */
+  position: relative;
+  overflow: hidden; /* скрывает эффекты за пределами кнопки */
+}
+
+.btn:hover {
+  background-color: #4A9BFC; /* чуть более тёмный синий при наведении */
+  border-color: #4A9BFC;
+  transform: translateY(-2px); /* слегка поднимает кнопку */
+  box-shadow: 0 4px 8px rgba(95, 171, 253, 0.3); /* добавляет тень */
+}
+
+.btn:active {
+  background-color: #3A8AFB; /* ещё более тёмный синий при нажатии */
+  border-color: #3A8AFB;
+  transform: translateY(0); /* возвращает в исходное положение */
+  box-shadow: 0 2px 4px rgba(58, 138, 251, 0.4); /* уменьшает тень */
+}
+
+/* Дополнительно: эффект нажатия (вдавленная кнопка) */
+.btn:active::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+.error-message {
+    color: #ff0000;
+    background-color: #ffe6e6;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-family: Calibri;
+}
+.field_name {
+    color: #262626;
+    text-decoration: none;
+    font-family: Calibri;
+    font-size: 16px;
+}
+
+.text_field {
+  width: 300px;
+  padding: 6px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-size: 16px;
+}

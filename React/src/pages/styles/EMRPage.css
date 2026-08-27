@@ -1,0 +1,77 @@
+.label {
+  color: green;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  height: 50px;
+  line-height: 50px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+}
+.emr_heading{
+  margin: 0; 
+  display: flex; 
+  align-items: center;
+  padding-bottom: 12px;
+  font-family: Arial, sans-serif;
+}
+.full_part {
+  width: 100%;
+  display: flex;
+  box-sizing: border-box;
+}
+.half_part {
+  width: 50%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0px 0;
+}
+
+.header-cell {
+  color: #305BAB;
+  border: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.data-cell {
+  width: 50%;
+  border: 1px solid #ddd;
+  color: #305BAB;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 5px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.comments_main {
+  margin-top: 20px;    /* Отступ сверху */
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  background-color: #f4f3f3;
+  padding: 15px;
+  width: 100%;
+  color: #305BAB;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Ссылка на удаление коммента */
+.link_comment_del {
+  color: #305BAB;
+  text-decoration: none;
+  cursor: pointer;
+
+}
+.link_comment_del:hover {
+  color: #013369; /* цвет при наведении (оранжевый) */
+}

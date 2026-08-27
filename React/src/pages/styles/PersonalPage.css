@@ -1,0 +1,125 @@
+.btn {
+  display: flex;
+  background-color: #5FABFD;
+  border: 1px solid #5FABFD;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 200px;
+  height: 30px;
+  font-family: Calibri;
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none; /* убирает подчёркивание, если кнопка — ссылка */
+  cursor: pointer; /* меняет курсор на указатель при наведении */
+  transition: all 0.3s ease-in-out; /* плавные переходы для всех изменяемых свойств */
+  position: relative;
+  overflow: hidden; /* скрывает эффекты за пределами кнопки */
+}
+
+.hello_text{
+  margin: 0; 
+  display: flex; 
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Общий div счетчика ОС */
+.count_main {
+    border: 1px solid #bfbfbf;
+    border-radius: 10px;
+    display: flex;
+    width: 360px; 
+    height: 61.5px;
+    margin-bottom: 15px;
+}
+/* div счетчика всех ОС */
+.count_total {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    color: #292929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    background-color: #E7E7E7; 
+    width: 180px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+/* div счетчика движимых ОС */
+.count_small_top {
+    background-color: #ADF0C7;
+    border-top-right-radius: 10px;
+    color: #292929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    width: 180px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+/* div счетчика недвижимых ОС */
+.count_small_bottom {
+    background-color: #FFF6B6;
+    border-bottom-right-radius: 10px;
+    color: #292929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    width: 180px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+
+
+/* Общий div строки в таблице с ОС */
+.erm_bar {
+    display: flex;
+    min-height: 30px;
+}
+/* Маленькие div строк в заголовке таблицы с ОС */
+.erm_bar_part_top {
+    display: flex;
+    justify-content: center;
+    color: #95A4B9;
+    margin: 0.3px;
+    border: 1px solid #bfbfbf;
+    border-radius: 5px;
+    width: 100%;
+    align-items: center;
+    font-family: Calibri;
+    font-size: 11px;
+}
+/* Маленькие div строк таблицы с ОС */
+.erm_bar_part {
+    display: flex;
+    color: #95A4B9;
+    padding-left: 12px;
+    margin: 0.3px;
+    border: 1px solid #bfbfbf;
+    border-radius: 5px;
+    width: 100%;
+    align-items: center;
+    font-family: Calibri;
+    font-size: 11px;
+    flex-wrap: wrap;
+    word-break: break-all;
+}
+
+
+/* Ссылки в таблице с ОС */
+.emr_link {
+  color: #95A4B9;
+  text-decoration: none;
+}
+.emr_link:hover {
+  color: #013369; /* цвет при наведении (оранжевый) */
+}
